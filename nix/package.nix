@@ -88,11 +88,11 @@ let
 
   flea-bin = stdenvNoCC.mkDerivation rec {
     pname = "flea-bin";
-    version = "0.4.0";
+    version = "0.5.2";
 
     src = fetchurl {
       url = "https://github.com/thisisgm/flea/releases/download/v${version}/flea-v${version}-linux-x86_64.tar.gz";
-      hash = "sha256-76RmxJFiKMrW43T58zshbvI29TUVdY/dxQLGly9cUNc=";
+      hash = "sha256-+udckP05dkObmqW7HdhjsKBdCUr/zVsgcjGj3v/2qLM=";
     };
 
     dontConfigure = true;
